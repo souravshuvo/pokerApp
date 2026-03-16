@@ -1,7 +1,7 @@
 class AppConstants {
   // Change this to your server IP/domain
-  static const String baseUrl = 'http://192.168.1.127:3000';
-  static const String socketUrl = 'http://192.168.1.127:3000';
+  static const String baseUrl = 'https://pokerroyal.up.railway.app';
+  static const String socketUrl = 'https://pokerroyal.up.railway.app';
 
   // API Endpoints
   static const String loginEndpoint = '/api/auth/login';
